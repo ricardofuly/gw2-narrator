@@ -1,0 +1,48 @@
+{
+  "mapId": 873,
+  "name": "Southsun Cove",
+  "region": "Kryta",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Southsun Cove. Areia dourada, água turquesa, palmeiras inclinadas sobre o mar. Depois da queda de Zhaitan, o Consórcio mandou uma expedição liderada por Canach para transformar esta ilha num paraíso para turistas." },
+        { "role": "narrador", "text": "Só que a ilha já tinha moradores. Os karka, fugidos dos horrores do Oceano Sem Fim, tinham se instalado aqui pouco antes. Provocados pela expedição, eles atravessaram o mar e atacaram Lion's Arch. A Lionguard precisou de estradas, cercos e postos avançados para derrubar o Karka Ancestral e retomar a ilha." }
+      ]
+    },
+    {
+      "id": "owain",
+      "trigger": { "type": "sector", "sectorId": 1093 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Owain's Refuge. Barracas e casas de palha erguidas às pressas. O Consórcio prometeu lares novos para os refugiados da guerra de Flame and Frost. Prometeu, cobrou, e entregou uma praia com garras." },
+        { "role": "humano", "text": "Vendi a casa e o barco para vir. Disseram que era recomeço. Agora eu durmo com uma faca do lado da rede e uma lista de contas do Consórcio debaixo do travesseiro." }
+      ]
+    },
+    {
+      "id": "pearl",
+      "trigger": { "type": "sector", "sectorId": 1090 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Pearl Islet. As pérolas daqui valem uma fortuna nos mercados de Lion's Arch, e é por elas que tanta gente ainda arrisca a pele entre os karka. A ganância é uma maré que sempre volta, por mais gente que se afogue nela." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Os colonos de Southsun disputam a ilha em quatro assentamentos, e o Consórcio só abre a loja dos seus economistas quando todos eles estão nas mãos dos colonos. Até a paz, aqui, tem preço de tabela." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "O sol de Southsun queima a pele e engana os olhos: tudo parece leve, colorido, de férias. Olhe com atenção para as cercas quebradas e as carapaças vazias de karka secando na areia. Esta ilha é a lembrança de que nenhum paraíso vem de graça." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "_comment": "Qual voz grava cada papel. engine: edge | piper | kokoro. Mudou algo aqui? Rode tools/generate_audio.py de novo: só as falas afetadas são regeradas.",
+  "roles": {
+    "narrador": { "label": "Thalita", "engine": "edge", "voice": "pt-BR-ThalitaMultilingualNeural", "rate": -8, "lang": "pt-BR" },
+    "humano":   { "label": "Faber", "engine": "piper", "voice": "pt_BR-faber-medium", "rate": 0 },
+    "sylvari":  { "label": "Faber", "engine": "piper", "voice": "pt_BR-faber-medium", "rate": 0 },
+    "asura":    { "label": "Faber", "engine": "piper", "voice": "pt_BR-faber-medium", "rate": 5 },
+    "antigo":   { "label": "Faber", "engine": "piper", "voice": "pt_BR-faber-medium", "rate": -8 },
+    "crianca":  { "label": "Faber", "engine": "piper", "voice": "pt_BR-faber-medium", "rate": 5 },
+    "charr":    { "label": "Santa", "engine": "kokoro", "voice": "pm_santa", "rate": -5 },
+    "norn":     { "label": "Santa", "engine": "kokoro", "voice": "pm_santa", "rate": 0 }
+  }
+}

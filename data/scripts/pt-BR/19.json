@@ -1,0 +1,74 @@
+{
+  "mapId": 19,
+  "name": "Plains of Ashford",
+  "region": "Ascalon",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Plains of Ashford. Terra cor de ferrugem, céu baixo, ruínas humanas por toda parte. Isto já foi Ascalon, o reino orgulhoso dos humanos. Hoje é território da Iron Legion, e as chaminés dos charr soltam fumaça sobre as pedras de castelos antigos." },
+        { "role": "narrador", "text": "No ano 1070, o xamã charr Bonfaaz Burntfur fez chover cristais em chamas sobre o reino. A história chama esse dia de Searing. Vinte anos depois, quando a capital finalmente caiu, o rei Adelbern lançou uma maldição que transformou seu próprio povo em fantasmas. Eles ainda patrulham estas planícies, convencidos de que a guerra não acabou." }
+      ]
+    },
+    {
+      "id": "ascalon-city",
+      "trigger": { "type": "sector", "sectorId": 289 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "As ruínas da cidade de Ascalon. No ano 1090, a Flame Legion cercou estas muralhas para o assalto final e mandou os assassinos Fireshadow matar o rei. Adelbern respondeu com o Foefire, uma explosão de magia que destruiu os invasores e prendeu os ascalonianos entre a vida e a morte." },
+        { "role": "narrador", "text": "Os espectros ainda gritam ordens para soldados mortos há dois séculos e defendem portões que não existem mais. É a lealdade mais triste de Tyria." }
+      ]
+    },
+    {
+      "id": "abbey",
+      "trigger": { "type": "sector", "sectorId": 291 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "As ruínas da abadia. Antes do Searing, peregrinos vinham até aqui pedir bênçãos, e os sinos tocavam ao amanhecer sobre campos verdes. Hoje sobraram um arco, meia escadaria e o vento passando pelas janelas vazias." },
+        { "role": "narrador", "text": "Feche os olhos por um instante e tente ouvir os sinos. É tudo o que resta deles: um eco na cabeça de quem ainda lembra." }
+      ]
+    },
+    {
+      "id": "smokestead",
+      "trigger": { "type": "sector", "sectorId": 270 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Smokestead. Oficinas, tanques em conserto e o barulho constante de metal sendo martelado. Para os charr, isto é a prova de que tomaram esta terra e a fizeram funcionar." },
+        { "role": "charr", "text": "Os humanos choram pelas ruínas deles. A gente constrói em cima. Terra não é de quem perdeu, é de quem mantém de pé. E de quem faz o melhor churrasco: pergunta pelo Pitmaster Portersmoke." }
+      ]
+    },
+    {
+      "id": "spirit-hunters",
+      "trigger": { "type": "sector", "sectorId": 272 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Victor's Presidium. Os charr daqui caçam fantasmas como quem caça ratos: com armadilhas, máquinas de captura e um orgulho meio desconfortável. Os espectros de Ascalon atacam os postos de comando ao anoitecer, e todo soldado da Iron Legion conhece o frio que vem antes deles." }
+      ]
+    },
+    {
+      "id": "lament",
+      "trigger": { "type": "sector", "sectorId": 293 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Human's Lament. Um nome dado pelos vencedores, com uma pitada de crueldade. Para os humanos que ainda carregam Ascalon no sangue, o nome é só a verdade." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Os Separatists, humanos que não aceitam a paz com os charr, ainda atacam estas estradas com catapultas e emboscadas. Eles lutam pelo mesmo reino que os fantasmas defendem. A diferença é que os fantasmas não têm escolha." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "Olhe em volta. Charr e fantasmas dividem as mesmas colinas, cada um certo de que esta terra é sua. Em Ascalon, o passado não aceita ir embora, e o presente não aceita esperar." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "mapId": 23,
+  "name": "Kessex Hills",
+  "region": "Kryta",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Kessex Hills. Colinas cobertas de bosque, lagos escuros, a estrada para Lion's Arch serpenteando entre pedras cheias de musgo. Ao sul começam as terras dos tengu, o Dominion of Winds, fechado atrás de muralhas que nenhum estrangeiro atravessa." },
+        { "role": "narrador", "text": "Aqui Kryta deixa de ser campo dourado e vira fronteira. Centauros cercam fortes, krait caçam gente nas margens, bandidos fecham a estrada com barricadas. E nas cavernas de Eukaryan ainda se escondem os restos da Aliança Tóxica, que um dia ergueu nestas colinas uma torre de pesadelo." }
+      ]
+    },
+    {
+      "id": "fort-salma",
+      "trigger": { "type": "sector", "sectorId": 77 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Fort Salma. Muralhas marcadas por pedras de catapulta, estandartes azuis desbotados pelo sol. Os centauros já cercaram este forte mais de uma vez, e cada cerco quebrado custou nomes que agora estão gravados na capela do pátio." },
+        { "role": "humano", "text": "Toda manhã eu subo na muralha e conto as fazendas lá embaixo. Enquanto o número bater com o de ontem, a noite valeu." }
+      ]
+    },
+    {
+      "id": "eukaryan",
+      "trigger": { "type": "sector", "sectorId": 69 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "As cavernas de Eukaryan. O ar aqui tem um gosto adocicado e errado, e as plantas nas paredes brilham num verde doentio. Krait e sylvari da Nightmare Court se uniram sob Scarlet Briar e espalharam veneno por estas colinas." },
+        { "role": "narrador", "text": "A torre caiu, mas a terra demora a esquecer. Os moradores ainda fervem a água duas vezes antes de beber." }
+      ]
+    },
+    {
+      "id": "viathan",
+      "trigger": { "type": "sector", "sectorId": 80 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "O lago Viathan. Água parada e espelhada, juncos altos, a silhueta de uma vila quaggan na margem. Por baixo dessa calma, os krait armam emboscadas e levam aldeões para a despensa que eles chamam, sem ironia nenhuma, de Krait's Larder." },
+        { "role": "narrador", "text": "Os quaggans cantam para os filhotes dormirem. Quando a canção para de repente, toda a margem sabe o que significa." }
+      ]
+    },
+    {
+      "id": "greatcamp",
+      "trigger": { "type": "sector", "sectorId": 71 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Overlord's Greatcamp. Paliçadas de troncos, tambores, couro curtindo ao sol. Daqui os centauros comandam as trincheiras de Kessex e planejam o próximo ataque às pedreiras dos humanos." },
+        { "role": "narrador", "text": "Os soldados da Seraph chamam este lugar de covil. Os centauros o chamam de lar. Os dois lados enterraram gente demais nestas colinas para lembrar quem atirou a primeira lança." }
+      ]
+    },
+    {
+      "id": "draithor",
+      "trigger": { "type": "sector", "sectorId": 739 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Draithor's Demesnes. Ruínas de uma propriedade antiga, agora tomada por bandidos. É para cá que eles arrastam os mercadores da Black Lion que capturam na estrada, e de onde saem os canhões que ameaçam os carregamentos de minério." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "humano", "text": "Dizem que o Gort limpou o poço dele de ettins sozinho. Mentira. Ele chamou meio mundo, gritou ordens e no fim ficou com a fama. Mas o poço está limpo, isso ninguém nega." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "O vento entre as árvores de Kessex já carregou gritos de batalha, canções de taverna e o sino de alarme de Fort Salma. Agora carrega só o cheiro de chuva chegando do sul. A floresta volta a crescer sobre as trincheiras, folha por folha." }
+      ]
+    }
+  ]
+}

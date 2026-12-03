@@ -1,0 +1,9 @@
+out/
+.vs/
+.vscode/
+.claude/settings.local.json
+*.user
+
+# cópia antiga (v1) dos roteiros; os atuais ficam em data/scripts/
+/GW2Narrador/
+__pycache__/

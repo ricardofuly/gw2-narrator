@@ -1,0 +1,65 @@
+{
+  "mapId": 28,
+  "name": "Wayfarer Foothills",
+  "region": "Shiverpeak Mountains",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Wayfarer Foothills. Neve até os joelhos, pinheiros carregados de gelo e, ao longe, uma canção de caça. Esta é a porta de entrada da terra dos norn, logo abaixo de Hoelbrak." },
+        { "role": "narrador", "text": "Os norn não nasceram aqui. Viviam mais ao norte, nas Far Shiverpeaks, até que Jormag, o dragão ancião do gelo, despertou e os expulsou. No vale ao sul ficam os santuários dos quatro grandes Espíritos da Natureza. Na taiga ao norte, os Sons of Svanir e os icebrood, servos do dragão, esperam a hora de descer." }
+      ]
+    },
+    {
+      "id": "svanir",
+      "trigger": { "type": "sector", "sectorId": 215 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Svanir's Dome. O nome vem do primeiro campeão de Jormag nesta era. Há uns duzentos e cinquenta anos, Svanir e a irmã, Jora, cruzavam o lago congelado de Drakkar quando uma voz subiu do gelo prometendo poder." },
+        { "role": "narrador", "text": "Jora teve medo e tentou arrastar o irmão para longe. Svanir bateu nela, chamou-a de fraca, e ficou para ouvir. Os Sons of Svanir ainda adoram essa escolha como se fosse coragem." }
+      ]
+    },
+    {
+      "id": "grawlenfjord",
+      "trigger": { "type": "sector", "sectorId": 198 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Grawlenfjord. Os grawl daqui veneram qualquer coisa grande e poderosa: uma pedra estranha, um pássaro bonito, às vezes um aventureiro. Seus xamãs animam elementais de gelo e roubam ovos de draco, e os norn riem deles, mas trancam a despensa." }
+      ]
+    },
+    {
+      "id": "hunters-lake",
+      "trigger": { "type": "sector", "sectorId": 211 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Hunter's Lake. Pescadores norn abrem buracos no gelo, caçadores secam peles ao sol fraco. Mais ao norte, os dredge levantam torres e cavam minas, e de vez em quando um comissário dredge aparece para conferir a produção." },
+        { "role": "norn", "text": "O dredge quer o metal da montanha. O norn quer a caça da montanha. A montanha não quer ninguém, e por isso todo mundo briga." }
+      ]
+    },
+    {
+      "id": "solitude",
+      "trigger": { "type": "sector", "sectorId": 217 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Solitude Vale. Um vale quieto, cercado de neve e silêncio. Os norn vêm aqui quando precisam pensar, ou chorar sem plateia. Até um povo de gigantes que canta, bebe e briga com alegria precisa de um lugar para ficar sozinho com as próprias perdas." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Um escultor norn chamado Ulfred passa os dias procurando o lugar perfeito para sua estátua de gelo. Os Sons of Svanir já destruíram duas. Ele recomeça sempre, com a mesma paciência, como se a teimosia fosse parte da obra." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "Olhe as pegadas na neve: lobo, urso, norn. Aqui todos caçam e todos são caçados. É uma vida dura, mas honesta, e os norn não a trocariam por nenhuma cidade de pedra do mundo." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "mapId": 27,
+  "name": "Lornar's Pass",
+  "region": "Shiverpeak Mountains",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Lornar's Pass. Uma das duas grandes passagens que cortam as Shiverpeaks de norte a sul. Penhascos que somem nas nuvens, cachoeiras congeladas, trilhas tão estreitas que um passo errado é o último." },
+        { "role": "narrador", "text": "O nome vem de Lornar, um anão lendário que, no ano 534, segurou sozinho uma invasão de gigantes das colinas. Hoje quem guarda a passagem é outro tipo de herói: os estudiosos da Durmand Priory, que mantêm aqui a sua sede principal." }
+      ]
+    },
+    {
+      "id": "priory",
+      "trigger": { "type": "sector", "sectorId": 947 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "A Durmand Priory. Estudiosos de todas as raças copiam livros, decifram ruínas e guardam a história de Tyria. Eles acreditam que, para derrotar os dragões, é preciso primeiro entendê-los, e escoltam caravanas inteiras de artefatos por estas trilhas." },
+        { "role": "asura", "text": "A maioria acha que a guerra se vence com espadas. Erro estatístico clássico. Ela se vence com informação. A espada só entra no final, para o trabalho sujo." }
+      ]
+    },
+    {
+      "id": "lamentation",
+      "trigger": { "type": "sector", "sectorId": 339 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Lake of Lamentation. Águas frias e imóveis, cercadas de montanhas. Ninguém sabe ao certo quem deu esse nome nem o que foi lamentado aqui. Alguns lugares guardam tristezas que não precisam ser contadas: basta sentar na margem e sentir." }
+      ]
+    },
+    {
+      "id": "demons-maw",
+      "trigger": { "type": "sector", "sectorId": 320 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Demon's Maw. A montanha se abre aqui como uma boca escancarada. Diabretes de enxofre saem das fendas, e os viajantes mais supersticiosos deixam uma oferenda na pedra antes de passar." }
+      ]
+    },
+    {
+      "id": "godspurs",
+      "trigger": { "type": "sector", "sectorId": 333 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "The Godspurs. Picos que perfuram o céu. No sudeste destas montanhas existe um templo de Grenth, abandonado há muito tempo. Os deuses partiram, os picos ficaram, e continuam lembrando a todo mundo o quanto somos pequenos." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Nos últimos tempos, norn das herdades da passagem contam de criaturas feitas de metal e vapor saindo de portais e atacando as casas. Os estudiosos do Priorado anotam tudo e ainda não sabem dizer de onde elas vêm." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "norn", "text": "O anão Lornar segurou a passagem sozinho contra um exército de gigantes. Sozinho! Eu não consigo segurar a porta da taverna quando o vento sopra forte. Respeito os anões. Mesmo os de pedra." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "mapId": 39,
+  "name": "Mount Maelstrom",
+  "region": "Tarnished Coast",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Mount Maelstrom. A ponta sul das Steamspur Mountains. Esta região já foi coberta de neve, até que um vulcão gigantesco acordou e derreteu tudo. O nome vem dele, e o vulcão ainda manda aqui." },
+        { "role": "narrador", "text": "Das fissuras saem os destroyers, criaturas de magma do dragão Primordus. A Inquest coleta a essência deles em laboratórios como o Crucible of Eternity, os Risen chegam pela costa, e os asura honestos tentam sobreviver no meio disso tudo." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Sinta o calor subindo do chão. Lá embaixo, o mundo ainda está se formando, derretendo e endurecendo como fazia antes de qualquer povo existir. Aqui fica claro que somos visitantes num mundo muito mais velho do que as nossas guerras." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 420 },
+      "lines": [
+        { "role": "narrador", "text": "Os coletores da Inquest drenam a essência dos destroyers para alimentar experimentos que ninguém de fora entende. Quando os núcleos de energia explodem, as fissuras do vulcão cospem mais criaturas. A Inquest chama isso de efeito colateral aceitável." }
+      ]
+    },
+    {
+      "id": "idle-3",
+      "trigger": { "type": "idle", "minSec": 660 },
+      "lines": [
+        { "role": "asura", "text": "Instável? Claro que é instável. Se fosse estável, qualquer um conseguiria estudar. O perigo é o preço da descoberta, e eu sempre pago à vista." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "mapId": 29,
+  "name": "Timberline Falls",
+  "region": "Shiverpeak Mountains",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Timberline Falls. Aqui o gelo das montanhas encontra a floresta. Cachoeiras despencam dos penhascos, rios cortam vales verdes, e o ar é tão limpo que chega a doer nos pulmões. Estamos na ponta das Steamspur Mountains, onde a neve começa a perder a briga." },
+        { "role": "narrador", "text": "Mas a água que traz vida também traz guerra. Hylek, quaggans e krait disputam as margens do lago Nonmoa. Dredge e grawl brigam a nordeste. E do sudoeste avançam os Risen de Orr, contidos a duras penas pela Vigília." }
+      ]
+    },
+    {
+      "id": "nonmoa",
+      "trigger": { "type": "sector", "sectorId": 546 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "O lago Nonmoa. Juncos altos, pássaros pernaltas, cabanas hylek sobre palafitas. A Vigília trouxe uma arma nova até estas margens para testar contra os mortos, e a pesquisadora Gabbi jura que vai funcionar, desta vez." },
+        { "role": "narrador", "text": "Os krait sequestram quaggans das aldeias vizinhas, e o chefe hylek Eztlitl defende a tribo como pode. No lago Nonmoa, ninguém tem o luxo de ser só espectador." }
+      ]
+    },
+    {
+      "id": "coil",
+      "trigger": { "type": "sector", "sectorId": 543 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Lair of the Coil. Uma gruta úmida onde os krait se enroscam como serpentes num ninho. Os quaggans da região querem esta caverna de volta, e quando um quaggan decide lutar, ele luta com uma fúria que ninguém espera de um rosto tão redondo." }
+      ]
+    },
+    {
+      "id": "serpent",
+      "trigger": { "type": "sector", "sectorId": 541 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Serpent Stones. Pedras dispostas como as escamas de uma serpente gigante. Os Risen já se espalharam até aqui, e os viajantes atravessam rápido, olhando para trás. Nas pedras, iniciais riscadas por gente que passou e quis deixar um sinal de que esteve viva." }
+      ]
+    },
+    {
+      "id": "guilty-tears",
+      "trigger": { "type": "sector", "sectorId": 555 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Guilty Tears. Um nome que pesa. Ninguém lembra quem chorou aqui, nem por qual culpa. O lugar convida a parar e pensar no que fizemos e não devíamos, e no que devíamos e não fizemos." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Em Caer Evermore, os líderes de uma comunidade montanhesa resistem aos Risen atrás de muros de pedra antiga. Cada ataque repelido é comemorado com pão quente e uma canção que ninguém lembra mais quem escreveu." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "Feche os olhos e escute só a água. Nenhuma espada, nenhum grito, nenhum dragão. Por um momento, o mundo é só isso: um rio descendo a montanha, como sempre desceu." }
+      ]
+    }
+  ]
+}

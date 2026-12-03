@@ -1,0 +1,65 @@
+{
+  "mapId": 26,
+  "name": "Dredgehaunt Cliffs",
+  "region": "Shiverpeak Mountains",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Dredgehaunt Cliffs. Logo ao sul de Hoelbrak, penhascos de gelo debruçados sobre minas e cidades antigas dos anões. Sob seus pés, o barulho constante de máquinas." },
+        { "role": "narrador", "text": "Os dredge foram escravos dos anões por gerações. Quando os anões viraram pedra e desceram para as profundezas, eles se libertaram, e hoje querem desfazer tudo o que é anão. O Priorado estuda estas ruínas para entender quem eram os antigos senhores. Os dredge preferem enterrá-las de vez." }
+      ]
+    },
+    {
+      "id": "heimdahl",
+      "trigger": { "type": "sector", "sectorId": 516 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Heimdahl's Last Stand. Outro nome deixado por alguém que lutou até o fim. Os norn gravam essas histórias nas pedras e nas canções. Morrer bem, para eles, é quase tão importante quanto viver bem." },
+        { "role": "norn", "text": "Heimdahl não voltou para casa. O nome dele voltou. E enquanto alguém cantar, ele continua aqui com a gente." }
+      ]
+    },
+    {
+      "id": "coalmine",
+      "trigger": { "type": "sector", "sectorId": 520 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Black Earth Coalmine. Túneis escuros, trilhos enferrujados, o eco de picaretas que nunca param. Os dredge enxergam mal, mas ouvem tudo, e cada passo seu ecoa lá embaixo." },
+        { "role": "narrador", "text": "É difícil odiar por completo um povo que nasceu acorrentado. Os dredge não facilitam: para eles, todo estranho da superfície é um futuro senhor de escravos." }
+      ]
+    },
+    {
+      "id": "wyrmblood",
+      "trigger": { "type": "sector", "sectorId": 532 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Wyrmblood Lake. Água escura e gelada, e uma barracuda ancestral que os pescadores juram ser do tamanho de um barco. Ela espanta os cardumes do lago inteiro, e há anos alguém promete pescá-la no próximo inverno." }
+      ]
+    },
+    {
+      "id": "kolkorensburg",
+      "trigger": { "type": "sector", "sectorId": 533 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Kolkorensburg. Os dredge cercam fortificações anãs que ainda resistem ao tempo, como a Granite Citadel, e cada pedra arrancada das muralhas é comemorada nos túneis como uma pequena revolução." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Os jotun dominam o leste destes penhascos e às vezes descem para roubar de volta as próprias armas antigas, guardadas por estudiosos. Para eles, aquelas lâminas são a última lembrança de um tempo em que ainda eram grandes." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "Sinta a montanha vibrar. Lá embaixo, máquinas dredge cavam, martelam, constroem. Em Dredgehaunt, a superfície é só a casca. A vida de verdade acontece no escuro." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "mapId": 326,
+  "name": "Hoelbrak",
+  "region": "Shiverpeak Mountains",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 15 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Hoelbrak. Casas de madeira entalhada, fogueiras acesas, risadas ecoando na neve. A cidade dos norn não tem muralhas altas. Não precisa: os norn são as muralhas." },
+        { "role": "narrador", "text": "Ela nasceu de uma derrota. Quando os servos de Jormag expulsaram os norn das Far Shiverpeaks, o herói Asgeir guiou o povo para o sul. Antes de fugir, ele arrancou uma presa do próprio dragão, e foi por isso que o chamaram de Dragonrender. Aqui, Asgeir ergueu um pavilhão de caça e cravou a presa no centro." }
+      ]
+    },
+    {
+      "id": "great-lodge",
+      "trigger": { "type": "sector", "sectorId": 798 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "The Great Lodge. No centro do salão está a presa de Jormag. Jovens norn testam a força contra ela, um depois do outro. Dizem que, no dia em que alguém conseguir quebrá-la, será a hora de os norn retomarem a terra que perderam." },
+        { "role": "norn", "text": "Eu tentei três vezes. Machuquei o ombro duas. Knut Whitebear, o neto do Asgeir, riu de mim e me pagou uma cerveja. Ano que vem eu tento de novo." }
+      ]
+    },
+    {
+      "id": "bear",
+      "trigger": { "type": "sector", "sectorId": 793 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Bear Lodge. Os norn honram os Espíritos da Natureza, e quatro deles têm grandes pavilhões aqui: Urso, Leopardo da Neve, Lobo e Corvo. O Urso ensina força e resistência. Quando os norn estavam à beira do fim, foram os espíritos que estenderam a mão a Asgeir." }
+      ]
+    },
+    {
+      "id": "raven",
+      "trigger": { "type": "sector", "sectorId": 803 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Raven Lodge. Penas pretas, enigmas entalhados na madeira, xamãs que respondem uma pergunta com outra. O Corvo ensina a sabedoria de enxergar o que está escondido. Os norn escolhem um espírito para seguir, mas nunca desprezam os outros." }
+      ]
+    },
+    {
+      "id": "legends",
+      "trigger": { "type": "sector", "sectorId": 808 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Hall of Legends. Aqui se lembram os grandes feitos dos norn. Para este povo, a imortalidade não vem dos deuses, vem da memória. Quem tem a lenda contada em volta da fogueira nunca morre de verdade." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "norn", "text": "Ouviu falar do Asgeir? Ele lutou contra o dragão com a ajuda dos espíritos e de um pergaminho jotun que ninguém nunca mais achou. Se você encontrar esse pergaminho, me conta. Eu pago o hidromel do mês." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "Sinta o calor das fogueiras contra o frio cortante. Em Hoelbrak, ninguém fica sozinho por muito tempo. Alguém sempre oferece uma caneca e pede uma história. Pense bem na sua." }
+      ]
+    }
+  ]
+}

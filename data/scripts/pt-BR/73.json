@@ -1,0 +1,65 @@
+{
+  "mapId": 73,
+  "name": "Bloodtide Coast",
+  "region": "Kryta",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Bloodtide Coast. O nome não é poesia, é aviso. Do outro lado deste mar fica Orr, e a maré traz de lá o que o dragão Zhaitan levantou do fundo: cadáveres que andam, peixes podres que ainda nadam, uma corrupção que brota da areia como espinhos." },
+        { "role": "narrador", "text": "E a costa continua cheia de vida. Vilas hylek nos pântanos, quaggans nas lagoas, piratas nas enseadas, expedições do Priorado e da Vigília nas ruínas. Todo mundo aqui luta contra os Risen, e quase ninguém luta junto." }
+      ]
+    },
+    {
+      "id": "castavall",
+      "trigger": { "type": "sector", "sectorId": 319 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Flooded Castavall. Torres engolidas pela água até a metade, escadarias que descem direto para o mar. Estudiosos do Priorado vêm aqui procurar artefatos, e precisam de escolta, porque os mortos das ruínas não gostam de visita." },
+        { "role": "narrador", "text": "Um dia houve mercado nesta praça. Hoje, quando a maré baixa, as pedras do calçamento aparecem por alguns minutos, e depois somem de novo." }
+      ]
+    },
+    {
+      "id": "moles-head",
+      "trigger": { "type": "sector", "sectorId": 299 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Mole's Head. Túneis que entram fundo na rocha, onde os dredge guardam armas e a Vigília manda equipes inteiras para descobrir o que eles estão construindo. Nem todas voltam com o relatório completo." }
+      ]
+    },
+    {
+      "id": "wraithwalker",
+      "trigger": { "type": "sector", "sectorId": 300 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Wraithwalker Woods. Árvores retorcidas, névoa que não sobe, passos que ninguém consegue ver. Até os piratas evitam esta floresta, e piratas não costumam evitar nada." },
+        { "role": "humano", "text": "Meu pai jurava que viu a mãe dele andando entre essas árvores, anos depois do enterro. Ele nunca mais pisou aqui. Eu também não deveria estar aqui." }
+      ]
+    },
+    {
+      "id": "laughing-gull",
+      "trigger": { "type": "sector", "sectorId": 310 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Laughing Gull Island. Um nome alegre para uma ilha de contrabandistas, tesouros enterrados e um bucaneiro ensanguentado que já tentou tomar Marshwatch Haven à força. O povo da costa sobrevive assim: rindo do perigo e apostando que amanhã o mar será mais generoso." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Em alguns pontos desta costa, o Pacto deixou memoriais para heróis que caíram contra Zhaitan: Forgal, Sieran, Tybalt. Soldados que passaram por aqui ainda voltam para caçar os comandantes Risen que tiraram a vida deles. Não é vingança, dizem. É acerto de contas." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "Escute as ondas. Os marinheiros mais velhos juram que, nas noites sem lua, dá para ouvir os sinos das catedrais de Orr do outro lado da água. Os mais novos riem. Os mais velhos não." }
+      ]
+    }
+  ]
+}

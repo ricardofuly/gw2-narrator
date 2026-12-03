@@ -1,0 +1,65 @@
+{
+  "mapId": 51,
+  "name": "Straits of Devastation",
+  "region": "Ruins of Orr",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Straits of Devastation. Você está pisando em Orr. Sinta o cheiro de sal e podridão, olhe para as colunas cobertas de coral e algas. Este estreito liga o continente à antiga ilha-reino, e cada palmo dele foi tomado à força." },
+        { "role": "narrador", "text": "Orr foi o reino humano mais sagrado de Tyria. Quando os charr invadiram, o vizir Khilbron, convertido em segredo ao deus caído Abaddon, lançou um feitiço que afundou o reino inteiro: o Cataclismo. Séculos depois, no ano 1219, Zhaitan despertou e ergueu Orr do mar, junto com seus mortos. Eles se chamam Risen, e servem ao dragão." }
+      ]
+    },
+    {
+      "id": "fort-trinity",
+      "trigger": { "type": "sector", "sectorId": 684 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Fort Trinity. A primeira posição do Pacto em solo orriano. Vigília, Sussurros e Priorado, três ordens que nunca confiaram umas nas outras, lutando juntas porque não havia escolha. Megalasers apontam para o mar, à espera dos navios de osso." },
+        { "role": "norn", "text": "Eu vi um charr carregar um sylvari ferido nas costas debaixo de chuva de flechas. Naquele dia eu entendi que o Pacto não era só um exército. Era uma promessa." }
+      ]
+    },
+    {
+      "id": "cathedral",
+      "trigger": { "type": "sector", "sectorId": 681 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Cathedral of Glorious Victory. Uma catedral erguida para celebrar a vitória e a coragem, agora tomada por mortos que não lembram o próprio nome. O dragão não só mata: ele profana tudo o que um povo amava." }
+      ]
+    },
+    {
+      "id": "triumph",
+      "trigger": { "type": "sector", "sectorId": 688 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Triumph Plaza. O Pacto avança daqui para o Templo de Balthazar, o deus da guerra. Para tomá-lo, as tropas precisam chegar ao Altar of Betrayal, e o caminho até lá é medido em reforços perdidos." },
+        { "role": "humano", "text": "Balthazar era o deus da guerra justa. Agora a gente luta contra os mortos dentro da casa dele. Se ele estivesse olhando, acho que ficaria do nosso lado." }
+      ]
+    },
+    {
+      "id": "elysium",
+      "trigger": { "type": "sector", "sectorId": 683 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Elysium Beach. Um nome que promete paraíso. Galeões do Pacto ancoram na enseada e são atacados por criaturas marinhas apodrecidas, e os marinheiros aprendem rápido a nunca olhar demais para a água." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Em algum ponto destas ruínas fica a torre do vizir. Um mago Risen ainda patrulha os arredores, como se guardasse o lugar onde a ruína de Orr começou. Até depois de morto, alguém continua cumprindo ordens." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "Os Risen caminham sem descanso. Às vezes você vê um deles parado, olhando o mar, como se lembrasse de alguma coisa. Pode ser só impressão. Pode ser o último pedaço de alguém que se recusa a desaparecer." }
+      ]
+    }
+  ]
+}

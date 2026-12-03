@@ -1,0 +1,64 @@
+{
+  "mapId": 54,
+  "name": "Brisban Wildlands",
+  "region": "Tarnished Coast",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Brisban Wildlands. Uma faixa quase desabitada entre a floresta dos sylvari e os laboratórios dos asura, cortada pelo rio Ullen e cheia de relíquias de tempos esquecidos. Ninguém manda aqui por completo." },
+        { "role": "narrador", "text": "E é por isso que tanta gente vem: os bandidos do Sinister Triad, espiões da Inquest, caçadores da Nightmare Court atrás de skritt para escravizar, observadores da Seraph tentando entender tudo isso. Brisban é uma terra de fronteira, e toda fronteira tem duas faces: liberdade e perigo." }
+      ]
+    },
+    {
+      "id": "skrittsburgh",
+      "trigger": { "type": "sector", "sectorId": 135 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Skrittsburgh. A cidade dos skritt, parecidos com ratos, que ficam mais espertos quanto mais estão juntos. Sozinho, um skritt é confuso. Em bando, é quase genial. Os bandidos de Angelan já tentaram tomar o centro da cidade, e os skritt os expulsaram, cada um carregando um pedaço do plano." }
+      ]
+    },
+    {
+      "id": "highwayman",
+      "trigger": { "type": "sector", "sectorId": 124 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Highwayman's Vale. Estrada estreita, árvores densas, muitas rotas de fuga. Os mercadores atravessam rápido e rezando." },
+        { "role": "humano", "text": "Ninguém nasce bandido. A gente vem pra cá porque não tinha mais pra onde ir. Um dia você percebe que virou exatamente aquilo de que fugia." }
+      ]
+    },
+    {
+      "id": "henge",
+      "trigger": { "type": "sector", "sectorId": 140 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "The Shattered Henge. Um círculo de pedras antigas, metade delas tombada. Ninguém sabe quem as ergueu, e cada povo que passa por aqui inventa uma explicação diferente, sempre com ele mesmo no papel principal." }
+      ]
+    },
+    {
+      "id": "proxemics",
+      "trigger": { "type": "sector", "sectorId": 1103 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Proxemics Lab. Um laboratório asura isolado no meio do mato. Criaturas atravessam o portal sem convite, agentes da Inquest rondam as cercas, e os pesquisadores juram que está tudo sob controle enquanto apagam um pequeno incêndio." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Em Joy's End, a Nightmare Court usa magia para enfeitiçar skritt e torná-los escravos. O nome do lugar não foi escolhido por acaso. Quem desfaz o feitiço vê os skritt piscarem, confusos, e voltarem correndo para o bando." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "Brisban não tem castelos, catedrais nem grandes heróis. Tem gente comum tentando sobreviver entre forças muito maiores do que ela. Por isso suas histórias pequenas tocam tão fundo." }
+      ]
+    }
+  ]
+}

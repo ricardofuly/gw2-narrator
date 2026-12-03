@@ -1,0 +1,72 @@
+{
+  "mapId": 34,
+  "name": "Caledon Forest",
+  "region": "Tarnished Coast",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Caledon Forest. Árvores que brilham suavemente, flores do tamanho de uma pessoa, e uma luz verde-dourada que parece vir de todo lugar ao mesmo tempo. No extremo sul da floresta fica The Grove, a cidade dos sylvari." },
+        { "role": "narrador", "text": "Os sylvari são o povo mais jovem de Tyria: despertam já adultos, falando, com o mundo inteiro para descobrir. Dividem esta floresta com vilas hylek e quaggans nos rios, e com ruínas de templos antigos que nenhum deles sabe quem construiu. Para eles, tudo ainda é novo. Até a tristeza." }
+      ]
+    },
+    {
+      "id": "morgan",
+      "trigger": { "type": "sector", "sectorId": 107 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Morgan's Spiral. Aqui a floresta escurece e os espinhos crescem. É território da Nightmare Court, sylvari que rejeitaram os ensinamentos de bondade e transformaram a crueldade em ideia de liberdade." },
+        { "role": "sylvari", "text": "Eles dizem que só estão sendo honestos sobre o que somos. Mas eu sonhei o mesmo Sonho que eles, e escolhi a luz. Ninguém nasce pesadelo. Alguém escolhe ser." }
+      ]
+    },
+    {
+      "id": "astorea",
+      "trigger": { "type": "sector", "sectorId": 102 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Village of Astorea. Os sylvari de Caer Astorea defendem as casas e os mosshearts, os pequenos guardiões de musgo da floresta, contra os ataques da Nightmare Court. É a guerra mais estranha de Tyria: irmãos do mesmo sonho, de lados opostos." }
+      ]
+    },
+    {
+      "id": "wychmire",
+      "trigger": { "type": "sector", "sectorId": 108 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Wychmire Swamp. Lama até a canela, névoa verde, mosquitos do tamanho de um punho. Mortos-vivos se arrastam por este pântano, e os Wardens, os guardiões sylvari da floresta, mandam batedores para descobrir de onde vêm as abominações." }
+      ]
+    },
+    {
+      "id": "titans",
+      "trigger": { "type": "sector", "sectorId": 98 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Titan's Staircase. Degraus gigantes de pedra e raiz subindo a encosta como se tivessem sido feitos para pés enormes. Sylvari recém-despertos sobem até o topo só para ver o mar, e ficam lá, parados, espantados com o horizonte." }
+      ]
+    },
+    {
+      "id": "mabon",
+      "trigger": { "type": "sector", "sectorId": 93 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Mabon Market. Comerciantes sylvari trocam frutas que brilham no escuro, tecidos de folha e histórias sobre o Sonho. Ninguém pechincha muito. Para muitos sylvari, a ideia de lucro ainda é uma curiosidade divertida." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Os Soundless são uma comunidade sylvari que vive em silêncio, à parte. A Nightmare Court ataca suas vilas e leva prisioneiros. Quem ajuda um deles a voltar para casa recebe em troca um aceno grave e nenhuma palavra." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "Repare como as plantas se viram levemente quando você passa. Em Caledon, a floresta não é cenário. Ela observa, ela sente, e de algum jeito lembra de quem foi gentil com ela." }
+      ]
+    }
+  ]
+}

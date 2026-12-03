@@ -1,0 +1,64 @@
+{
+  "mapId": 30,
+  "name": "Frostgorge Sound",
+  "region": "Shiverpeak Mountains",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Frostgorge Sound. O ponto mais ao norte das Shiverpeaks. Este estreito de mar e gelo não existia antes: foi aberto pela ascensão de Jormag, quando o dragão rasgou a montanha ao acordar." },
+        { "role": "narrador", "text": "Três santuários kodan se erguem aqui, cidades inteiras esculpidas no gelo flutuante. Um deles, o Honor of the Waves, já caiu sob um ataque conjunto dos icebrood e dos Sons of Svanir. Os outros dois continuam de pé, meditando à beira do fim do mundo." }
+      ]
+    },
+    {
+      "id": "highpeaks",
+      "trigger": { "type": "sector", "sectorId": 575 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Highpeaks. O vento aqui corta como faca. Os Sons of Svanir montam acampamentos nestas alturas e caçam quaggans e caravanas, levando prisioneiros para os seus ritos." },
+        { "role": "norn", "text": "Eu já vi a Garra de Jormag cruzar o céu. Não tem vergonha nenhuma em sentir medo. A vergonha é deixar o medo decidir por você." }
+      ]
+    },
+    {
+      "id": "lamentation-sea",
+      "trigger": { "type": "sector", "sectorId": 583 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "The Sea of Lamentation. Blocos de gelo rangem uns contra os outros como lamentos. Os kodan dizem que o mar lembra de tudo o que perdeu. O frio daqui não mata só o corpo. Ele mata a esperança, devagar, se você deixar." }
+      ]
+    },
+    {
+      "id": "refuge-shore",
+      "trigger": { "type": "sector", "sectorId": 585 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Refuge Shore. Náufragos kodan chegam a esta praia depois de perder o santuário, cansados, mas sem pressa, como se fosse falta de educação demonstrar desespero. Os quaggans da costa trazem peixe e cobertores sem perguntar nada." }
+      ]
+    },
+    {
+      "id": "earthshake",
+      "trigger": { "type": "sector", "sectorId": 577 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Earthshake Basin. Quando o chão treme aqui, não é a montanha se acomodando. Os dredge escavam por baixo do gelo, e às vezes o que se move é muito maior do que uma escavação." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Nas vilas quaggan da costa acontecem os Jogos Quaggan: corridas, desafios de flutuação, treinos de combate meio desajeitados. No meio do território do dragão do gelo, eles insistem em brincar. Ninguém aqui acha isso bobagem." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "O vento de Frostgorge traz vozes. Sussurros que prometem força, glória, vingança. É Jormag testando sua mente. Não responda. Continue andando. Às vezes, a maior vitória é simplesmente não ouvir." }
+      ]
+    }
+  ]
+}

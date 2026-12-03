@@ -1,0 +1,73 @@
+{
+  "mapId": 18,
+  "name": "Divinity's Reach",
+  "region": "Kryta",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 15 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Divinity's Reach. A última glória dos humanos, erguida entre os lagos Doric e Regent. O rei Baede a fundou no ano 1220, logo depois que a Ascensão de Orr mandou uma onda gigante sobre Lion's Arch e deixou Kryta sem capital." },
+        { "role": "narrador", "text": "A cidade é uma roda de pedra branca: seis distritos no térreo, cada um dedicado a um deus humano, e no alto o palácio da rainha Jennah. Aqui ficam a Seraph, a Ministry Guard e a Shining Blade, e aqui vivem humanos de todas as origens, inclusive os que não têm mais terra natal para onde voltar." }
+      ]
+    },
+    {
+      "id": "rurikton",
+      "trigger": { "type": "sector", "sectorId": 183 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Rurikton. O distrito dos ascalonianos, com o nome do príncipe Rurik, que guiou os sobreviventes de Ascalon pelas montanhas geladas até Kryta. Aqui moram descendentes daquele êxodo e refugiados de Ebonhawke, e um portal asura liga o bairro direto à última fortaleza humana de Ascalon." },
+        { "role": "humano", "text": "A gente faz um brinde ao príncipe em toda festa. Ele não chegou ao fim da viagem. A gente chegou por causa dele." }
+      ]
+    },
+    {
+      "id": "ossan",
+      "trigger": { "type": "sector", "sectorId": 186 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Ossan Quarter. Arcos pintados, cúpulas e o cheiro de especiarias de um continente distante. É o bairro dos elonianos e de seus descendentes, gente que atravessou o mar há gerações e manteve a cozinha, a música e o sotaque." }
+      ]
+    },
+    {
+      "id": "pavilion",
+      "trigger": { "type": "sector", "sectorId": 184 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "The Crown Pavilion. Antes, aqui ficava o distrito dos humanos de origem canthana, o bairro das artes da cidade. Um dia o chão cedeu num grande desabamento, e o distrito inteiro foi engolido. Sobre o buraco, ergueram este pavilhão de torneios e festivais." },
+        { "role": "narrador", "text": "Quando a cidade quer lembrar que ainda sabe se alegrar, é para cá que ela vem. Quase ninguém pensa no bairro que existia embaixo." }
+      ]
+    },
+    {
+      "id": "salma",
+      "trigger": { "type": "sector", "sectorId": 187 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Salma District. Casas krytanas, vizinhos que se conhecem pelo nome, crianças correndo pelos becos. O distrito leva o nome da rainha Salma, das velhas lendas de Kryta. Os palácios guardam o poder; bairros como este guardam a alma de uma cidade." }
+      ]
+    },
+    {
+      "id": "commons",
+      "trigger": { "type": "sector", "sectorId": 736 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Eastern Commons. Barracas, lojas, músicos de rua e os moradores mais pobres da capital. É aqui que acontecem as feiras e os festivais, e é aqui que se ouve, em voz baixa, o que a cidade pensa de verdade sobre o palácio." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Balthazar, Dwayna, Grenth, Kormir, Lyssa e Melandru. Cada praça leva o nome de um deus que partiu de Tyria há muito tempo. Os humanos continuam acendendo velas nas estátuas, como quem deixa uma luz acesa na janela de um quarto que ninguém teve coragem de esvaziar." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "Ouça os sinos, os pregões, os passos da Seraph nas muralhas. Por trás de tanta grandeza, Divinity's Reach é uma cidade com medo: dos centauros, dos bandidos, das intrigas no palácio, dos dragões. E todas as noites ela acende suas lanternas, uma por uma." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "mapId": 24,
+  "name": "Gendarran Fields",
+  "region": "Kryta",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Gendarran Fields. Planícies largas sob um céu imenso, e ao norte a muralha branca das Shiverpeaks. Esta é a fronteira leste do reino humano, onde as estradas de Lion's Arch, das montanhas e das terras dos charr se cruzam." },
+        { "role": "narrador", "text": "Aqui vivem humanos, norn, charr e quaggans lado a lado, e todos eles dividem os mesmos problemas: centauros na fronteira, piratas no litoral, dredge cavando por baixo dos celeiros. Quem escolhe morar em Gendarran escolhe também nunca dormir tranquilo." }
+      ]
+    },
+    {
+      "id": "vigil-keep",
+      "trigger": { "type": "sector", "sectorId": 948 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Vigil Keep. A fortaleza da Ordem da Vigília, onde guerreiros de todas as raças treinam para um único propósito: estar de pé quando os dragões vierem. No pátio, um charr corrige a postura de um sylvari enquanto um norn ri dos dois." },
+        { "role": "norn", "text": "Na Vigília ninguém pergunta de onde você veio. Perguntam só uma coisa: você fica de pé quando o dragão olhar para você? Eu fiquei. As pernas tremeram, mas ficaram." }
+      ]
+    },
+    {
+      "id": "ascalon-settlement",
+      "trigger": { "type": "sector", "sectorId": 254 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Ascalon Settlement. Casas construídas por descendentes de quem perdeu um reino inteiro para os charr. As bandeiras ainda têm as cores de Ascalon, desbotadas por gerações de sol." },
+        { "role": "humano", "text": "Meu bisavô nasceu em Ascalon e nunca voltou. Ensinou a gente a cantar as músicas de lá. Quando os charr passam pela estrada, a gente canta mais alto. Não é ódio. É só para lembrar." }
+      ]
+    },
+    {
+      "id": "almuten",
+      "trigger": { "type": "sector", "sectorId": 264 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Almuten Estates. Uma mansão de nobres com jardins bem cuidados, invadida mais de uma vez por piratas que desembarcam na costa atrás de prata e reféns. As janelas quebradas foram trocadas tantas vezes que o vidraceiro da vila já virou herói local." }
+      ]
+    },
+    {
+      "id": "lionbridge",
+      "trigger": { "type": "sector", "sectorId": 253 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Lionbridge Expanse. A brisa começa a trazer sal e alcatrão: Lion's Arch está perto. Caravanas, peregrinos e fugitivos passam por esta estrada todos os dias, cada um com um motivo diferente para não olhar para trás." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Em Junction Haven, os dredge saem do chão sem aviso e levam tudo que é de metal: panelas, pregos, ferraduras. Os moradores aprenderam a guardar as ferramentas de madeira. Os dredge não têm interesse nenhum em madeira." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "Olhe para as Shiverpeaks ao norte. Gelo eterno, anões transformados em pedra, um dragão adormecido sob a neve. Daqui de baixo elas parecem só um cartão-postal. A distância deixa até o perigo com cara de paisagem." }
+      ]
+    }
+  ]
+}

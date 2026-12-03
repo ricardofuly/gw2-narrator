@@ -1,0 +1,86 @@
+{
+  "mapId": 15,
+  "name": "Queensdale",
+  "region": "Kryta",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Queensdale. Trigo até o horizonte, moinhos rangendo ao vento, cheiro de terra recém-arada. Esta planície é metade do reino de Kryta e o celeiro de Divinity's Reach, que brilha logo ao norte." },
+        { "role": "narrador", "text": "Os humanos perderam Ascalon para os charr, viram Orr afundar e assistiram aos próprios deuses partirem em silêncio. Aqui, no último reino que lhes restou, eles plantam como quem segura uma promessa com as duas mãos." },
+        { "role": "narrador", "text": "Mas repare nas cercas reforçadas e nos vigias da Seraph em cada colina. Bandidos rondam as estradas, e a leste os centauros Tamini esperam a próxima colheita para atacar." }
+      ]
+    },
+    {
+      "id": "shaemoor",
+      "trigger": { "type": "sector", "sectorId": 65 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Shaemoor. Casas de pedra baixa, um poço no centro, varais com roupa secando. Foi aqui que os centauros desceram as colinas num dia de feira e incendiaram os campos, e foi aqui que muitos heróis de Kryta empunharam uma espada pela primeira vez." },
+        { "role": "humano", "text": "A guarnição ficou nas mãos dos Tamini por uma noite inteira. Meu pai ficou trancado no porão com as cabras. Até hoje ele não come carne de cabra. Diz que dividiram o medo." }
+      ]
+    },
+    {
+      "id": "beetletun",
+      "trigger": { "type": "sector", "sectorId": 48 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "O condado de Beetletun. Pomares, colmeias, uma carroça de circo estacionada perto do celeiro. Parece um lugar onde nada acontece. É justamente por isso que os Tamini o cobiçam." },
+        { "role": "narrador", "text": "Quando o acampamento de Holdland cai, os centauros vêm buscar os fazendeiros um por um, para trabalhar ou para servir de exemplo. E então a vila inteira, de forcados e lanternas, ajuda os soldados a retomar cada cerca." }
+      ]
+    },
+    {
+      "id": "claypool",
+      "trigger": { "type": "sector", "sectorId": 52 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Township of Claypool. O som de martelos não para nunca. Aqui funciona a maior forja de Kryta, e quase toda lâmina que a Seraph carrega passou por estas bigornas antes de partir para Harathi." },
+        { "role": "humano", "text": "O pessoal da capital acha que guerra se ganha com discurso no palácio. Guerra se ganha aqui, com mão queimada e três mil cravos de ferradura por semana." }
+      ]
+    },
+    {
+      "id": "dam",
+      "trigger": { "type": "sector", "sectorId": 55 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "A represa de Divinity. Pedra, água e o rugido constante das comportas. Ela irriga metade de Queensdale, e por isso vive sob ataque: bandidos tentam explodir os canos, harpias fazem ninho nas torres, e um elemental de terra já quase a pôs abaixo." },
+        { "role": "narrador", "text": "Os engenheiros da estação de bombeamento conhecem cada rachadura pelo nome. Quando uma nova aparece, eles não dormem até ela sumir." }
+      ]
+    },
+    {
+      "id": "godslost",
+      "trigger": { "type": "sector", "sectorId": 68 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Godslost Swamp. A névoa aqui não se dissipa nem ao meio-dia, e os sapos param de cantar quando você chega perto. Os fazendeiros chamam este brejo de terra esquecida pelos deuses." },
+        { "role": "narrador", "text": "De tempos em tempos, portais se abrem no mosteiro, nos Heartwoods e no próprio pântano, e criaturas do Submundo atravessam. No fim delas vem o Behemoth das Sombras, colossal, feito de escuridão. Queensdale inteira corre para fechá-los antes que ele chegue às fazendas." }
+      ]
+    },
+    {
+      "id": "taminn",
+      "trigger": { "type": "sector", "sectorId": 57 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Taminn Foothills. Totens de madeira, cascos marcados no barro, fumaça de acampamento. Estes morros dão nome aos Tamini, a tribo de centauros que disputa o leste de Queensdale palmo a palmo." },
+        { "role": "narrador", "text": "Para eles, as cercas e as estradas dos humanos é que são a invasão. Cada lado conta a mesma guerra com os papéis trocados." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "No mosteiro dos irmãos de Queensdale, o abade Mathias guarda uma cerveja famosa em toda a região. Os centauros já tentaram roubar os barris mais de uma vez, e os monges, que juraram não lutar, aprenderam a correr muito rápido." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "Olhe para o norte. As muralhas brancas de Divinity's Reach refletem o sol da tarde. Lá dentro, a rainha Jennah decide o destino de Kryta entre nobres e intrigas. Aqui fora, numa estrada de terra, um menino espanta coelhos de volta para o cercado. Os dois sustentam o mesmo reino." }
+      ]
+    }
+  ]
+}

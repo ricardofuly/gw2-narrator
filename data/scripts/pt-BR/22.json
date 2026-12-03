@@ -1,0 +1,64 @@
+{
+  "mapId": 22,
+  "name": "Fireheart Rise",
+  "region": "Ascalon",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Fireheart Rise. O extremo norte de Ascalon. O céu é avermelhado, o chão é quente, o ar tem gosto de cinza. Aqui a Flame Legion ergueu a Cidadela da Chama, o coração do que restou do seu poder." },
+        { "role": "narrador", "text": "Expulsos pelas outras legiões, os seguidores da chama pressionam as tribos grawl a se juntarem a eles e mantêm uma linha de castra pelos vales. E do oeste chegam refugiados kodan, os grandes ursos de Frostgorge, que perderam o próprio santuário para o dragão do gelo e vieram buscar abrigo justo no lugar mais quente do mundo." }
+      ]
+    },
+    {
+      "id": "liberation",
+      "trigger": { "type": "sector", "sectorId": 460 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Liberation Dell. Um nome cheio de esperança no meio da terra mais hostil de Ascalon. Daqui partem agentes e sabotadores para minar a Flame Legion por dentro." },
+        { "role": "charr", "text": "Dizem que a Flame Legion é forte. Não é. Ela só sabe assustar. E um charr que perde o medo é a coisa mais perigosa que existe." }
+      ]
+    },
+    {
+      "id": "apostate",
+      "trigger": { "type": "sector", "sectorId": 470 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Apostate Wastes. Terra devastada, batizada em nome dos que renegaram a fé da chama. Para a Flame Legion, traidores. Para o resto dos charr, heróis. Aqui, até o nome do lugar depende de quem conta a história." }
+      ]
+    },
+    {
+      "id": "forge-plains",
+      "trigger": { "type": "sector", "sectorId": 462 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Forge Plains. As linhas de suprimento das legiões passam por aqui, e as máquinas quebram com o calor tanto quanto com as emboscadas. Engenheiros charr consertam engrenagens com a pata enrolada em pano molhado." }
+      ]
+    },
+    {
+      "id": "mangonel",
+      "trigger": { "type": "sector", "sectorId": 478 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Mangonel Cavern. Uma caverna escura onde estudiosos do Priorado acendem lanternas uma por uma, devagar, porque a escuridão aqui tem dono. Cada lanterna acesa é um palmo de caverna reconquistado." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Os kodan refugiados caçam minotauros para sobreviver neste calor e passam as noites meditando, como faziam no gelo. Para eles, perder o santuário foi como perder um pedaço da alma. Ainda assim, cumprimentam cada viajante com uma reverência." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "Escute. Martelos em forjas distantes, o rugido da lava, pedras estalando com o calor. Fireheart Rise nunca dorme, assim como o ódio que a alimenta." }
+      ]
+    }
+  ]
+}

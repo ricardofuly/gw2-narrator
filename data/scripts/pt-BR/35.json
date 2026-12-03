@@ -1,0 +1,65 @@
+{
+  "mapId": 35,
+  "name": "Metrica Province",
+  "region": "Tarnished Coast",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Metrica Province. Pântanos, florestas densas, o rio Ullen serpenteando, e no meio da natureza selvagem, cubos flutuantes, torres de cristal e golems marchando em fila. Bem-vindo à terra dos asura." },
+        { "role": "narrador", "text": "Os asura viviam nas profundezas de Tyria até que as criaturas do Great Destroyer os expulsaram para a superfície. Pequenos no tamanho e gigantes no orgulho, transformaram a fuga em conquista. Esta província está cheia de laboratórios, antigos e modernos, e quase todos têm uma placa avisando para não tocar em nada." }
+      ]
+    },
+    {
+      "id": "thaumanova",
+      "trigger": { "type": "sector", "sectorId": 154 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Thaumanova Reactor. Isto era uma cidade asura. Embaixo dela, a Inquest estudava magia do caos e, pressionada por Scarlet Briar, misturou na experiência energia de dragão achando que era a mesma coisa. Não era." },
+        { "role": "narrador", "text": "A explosão rasgou o tecido da realidade e abriu fendas que trazem criaturas de toda Tyria. Sem querer, o desastre também revelou a rede de canais mágicos que cruza o mundo inteiro. Ninguém aqui sabe se deve lamentar ou anotar." }
+      ]
+    },
+    {
+      "id": "inquest",
+      "trigger": { "type": "sector", "sectorId": 159 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Inquest Outer Complex. A Inquest é o lado sombrio da genialidade asura: cientistas sem limites, dispostos a usar qualquer criatura e qualquer povo em nome do conhecimento. O mais perturbador é que eles não se acham vilões. Se acham apenas mais inteligentes do que o resto." }
+      ]
+    },
+    {
+      "id": "golemagical",
+      "trigger": { "type": "sector", "sectorId": 940 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Golemagical Institute. Golems de todos os tamanhos são testados aqui, alguns com mais sucesso que outros. Ultimamente, agentes da Inquest rondam os galpões atrás de peças, e os Peacemakers tentam desligar um lote de golems que decidiu ter vontade própria." },
+        { "role": "asura", "text": "Não foi um fracasso. Foi um resultado inesperado com alto valor de aprendizado. O fato de o golem estar perseguindo o diretor é um detalhe operacional." }
+      ]
+    },
+    {
+      "id": "soren-draa",
+      "trigger": { "type": "sector", "sectorId": 155 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Soren Draa. Asura jogam xadrez em mesas de pedra, e alguns trapaceiam coletando dados dos adversários. Aqui, até o lazer é uma competição de inteligência, e perder uma partida é motivo para escrever um artigo." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Os hylek do sul da província não confiam nos asura e têm bons motivos: krewes vivem invadindo os territórios deles para pesquisa. Às vezes a paz só volta depois que alguém derrota o chefe numa luta justa. Às vezes, nem assim." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "Os asura acreditam que o universo segue um padrão, a Eternal Alchemy, e que basta entendê-lo para dominá-lo. Olhando estes pântanos cheios de máquinas, você quase acredita neles. Quase." }
+      ]
+    }
+  ]
+}

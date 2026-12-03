@@ -1,0 +1,66 @@
+{
+  "mapId": 50,
+  "name": "Lion's Arch",
+  "region": "Kryta",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 15 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Lion's Arch. A cidade mais cosmopolita de Tyria, um porto que não jura lealdade a rei nenhum e se sustenta com sua marinha, seu dinheiro e a esperteza de seus capitães." },
+        { "role": "narrador", "text": "Ela já existia nos tempos do rei Doric, quando os humanos colonizaram Kryta. No ano 1219, a Ascensão de Orr mandou uma onda que afogou a velha cidade. Piratas e sobreviventes a reconstruíram sobre as ruínas, usando cascos de navio como telhado. Anos depois, Scarlet Briar a destruiu de novo, e de novo ela levantou." },
+        { "role": "narrador", "text": "Se existe um lugar que prova que as raças de Tyria só sobrevivem juntas, é este." }
+      ]
+    },
+    {
+      "id": "piazza",
+      "trigger": { "type": "sector", "sectorId": 868 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Grand Piazza. O coração da cidade. Charr pechincham com asura, norn contam vantagem para sylvari, e humanos tentam acompanhar todos ao mesmo tempo." },
+        { "role": "charr", "text": "Cem anos atrás, metade desta praça teria tentado me matar. Agora tentam me vender peixe. Isso eu chamo de progresso." }
+      ]
+    },
+    {
+      "id": "fort-marriner",
+      "trigger": { "type": "sector", "sectorId": 863 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Fort Marriner. Durante o ataque de Scarlet, defensores de todas as raças tentaram segurar a cidade daqui enquanto o caos tomava as ruas. Muitos ficaram até o fim." },
+        { "role": "narrador", "text": "Ande devagar e você vai notar flores em cantos discretos e nomes riscados nas pedras. Lion's Arch reconstruiu seus prédios. Não esqueceu sua gente." }
+      ]
+    },
+    {
+      "id": "harbor",
+      "trigger": { "type": "sector", "sectorId": 860 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Inner Harbor. Mastros, velas remendadas, gritos de estivadores e cheiro de peixe frito. Daqui partem navios para todos os cantos do mundo, cada um levando alguém que foge, que procura ou que finalmente volta para casa." }
+      ]
+    },
+    {
+      "id": "sharkmaw",
+      "trigger": { "type": "sector", "sectorId": 1029 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Sharkmaw Caverns. Debaixo da cidade, a água entra pelas grutas e ecoa como respiração. Lanternas penduradas nas paredes úmidas, cordas presas em argolas enferrujadas, pegadas recentes na areia. Alguém usa estas grutas com frequência, e prefere não ser visto." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Repare nas casas feitas de navios emborcados, nas pontes remendadas, nas bandeiras de mil cores. Nada aqui é perfeito. Tudo foi construído com o que sobrou, por gente que se recusou a ir embora." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "Nos festivais, a cidade inteira se enfeita. No Halloween, o Rei Louco Thorn passeia pelas ruas contando piadas terríveis, e as crianças fingem que não têm medo. Lion's Arch sabe que a festa também é uma forma de dizer aos dragões: ainda estamos aqui." }
+      ]
+    }
+  ]
+}

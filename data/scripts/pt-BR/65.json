@@ -1,0 +1,64 @@
+{
+  "mapId": 65,
+  "name": "Malchor's Leap",
+  "region": "Ruins of Orr",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Malchor's Leap. O noroeste de Orr: penhascos sobre o mar, catedrais em vários níveis, estátuas de Lyssa e Dwayna ainda impregnadas de magia. Até a corrupção de Zhaitan não conseguiu apagar a beleza deste lugar." },
+        { "role": "narrador", "text": "O nome guarda uma história de perda. Malchor era um escultor. Quando a deusa Dwayna partiu para Arah, ele subiu num destes penhascos e se jogou no mar. Algumas das estátuas que você vê pelo caminho podem ter saído das mãos dele." }
+      ]
+    },
+    {
+      "id": "radiance",
+      "trigger": { "type": "sector", "sectorId": 606 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Cathedral of Eternal Radiance. Erguida no alto, sobre níveis e mais níveis de pedra, com escadarias que confundem até os batedores do Pacto. Os construtores acreditavam que a luz deste templo nunca se apagaria." },
+        { "role": "narrador", "text": "A luz se apagou. Mas o Pacto acendeu fogueiras nos pátios, e soldados de todas as raças montam guarda nas escadarias. Não é a radiância que os antigos imaginaram. É luz, e em Orr isso já é resistência." }
+      ]
+    },
+    {
+      "id": "zephyrs",
+      "trigger": { "type": "sector", "sectorId": 599 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Cathedral of Zephyrs. O vento passa assobiando pelas colunas, e dizem que era essa a intenção: um templo que canta quando a brisa entra. Hoje a canção sai rouca, misturada com o arrastar de pés dos mortos." }
+      ]
+    },
+    {
+      "id": "lyss",
+      "trigger": { "type": "sector", "sectorId": 607 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Valley of Lyss. Lyssa era a deusa gêmea da beleza e da ilusão. O vale ainda tem algo de miragem: reflexos que demoram a sumir, sombras que parecem se mover sozinhas, e armas espectrais que se refazem depois de destruídas." }
+      ]
+    },
+    {
+      "id": "ilya",
+      "trigger": { "type": "sector", "sectorId": 608 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Garden of Ilya. Um jardim que sobreviveu, de algum modo, a séculos no fundo do mar e ao toque do dragão. Algumas flores ainda insistem em nascer entre as pedras. Se até aqui a vida acha um caminho, não existe lugar no mundo onde a esperança seja impossível." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Escondida nestas ruínas, a Inquest mantém uma base secreta e drena a energia de orbes orrianos para seus experimentos. Agentes da Ordem dos Sussurros entram de madrugada para sabotá-la. Até em Orr, os vivos encontram tempo para brigar entre si." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "Olhe o mar lá embaixo, batendo contra os penhascos. Foi daqui que Malchor saltou, sem a deusa que inspirava suas mãos. O mar continua batendo, como se ainda tentasse contar a história dele." }
+      ]
+    }
+  ]
+}

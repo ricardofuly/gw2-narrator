@@ -1,0 +1,64 @@
+{
+  "mapId": 25,
+  "name": "Iron Marches",
+  "region": "Ascalon",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Iron Marches. Lagos escuros, florestas espinhosas, castra de pedra no alto dos morros. Aqui fica uma das maiores fortalezas da Flame Legion fora da Cidadela da Chama, e a Iron Legion disputa cada acampamento com ela, um por um." },
+        { "role": "narrador", "text": "No meio da guerra entre legiões, a terra ainda guarda Ascalon: as ruínas de Old Piken, um trecho enorme da Great Northern Wall e o Searing Cauldron, o caldeirão que a Flame Legion usou há duzentos e cinquenta anos para fazer chover fogo sobre os humanos." }
+      ]
+    },
+    {
+      "id": "clarent",
+      "trigger": { "type": "sector", "sectorId": 438 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Sunken Halls of Clarent. Salões afundados na terra, colunas quebradas, inscrições que já ninguém lê. Os charr passam por aqui sem olhar duas vezes. Mas alguém um dia construiu estes salões com orgulho e escolheu o nome de cada um." }
+      ]
+    },
+    {
+      "id": "victium",
+      "trigger": { "type": "sector", "sectorId": 451 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Victium Moors. Charnecas cobertas de névoa, onde o silêncio pesa nos ombros. À noite, dizem, dá para ouvir botas marchando em formação, embora não haja ninguém na estrada." },
+        { "role": "charr", "text": "Fantasmas, sempre fantasmas. Não tenho medo deles. Fico triste. Ninguém deveria ficar preso numa guerra que já acabou." }
+      ]
+    },
+    {
+      "id": "champions-shield",
+      "trigger": { "type": "sector", "sectorId": 433 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Champion's Shield. Daqui se vê a linha de castra que a Flame Legion ergueu nos morros: Invictus, Firewatch, e outros com nomes de vitória. A Iron Legion monta morteiros nas encostas e toma um de cada vez, sabendo que a Flame Legion vai tentar retomar na mesma noite." }
+      ]
+    },
+    {
+      "id": "infestation",
+      "trigger": { "type": "sector", "sectorId": 454 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "The Infestation. O nome já avisa. Nas Iron Marches, os Branded do dragão de cristal também atacam torres e acampamentos, e até os ogros de Grostogg's Kraal, que não gostam de ninguém, aceitam ajuda para mantê-los longe." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Os ritualistas da Flame Legion tentam invocar efígies de fogo nestas colinas, gigantes de chama em honra aos seus falsos deuses. Quando uma delas se ergue, o céu fica laranja por quilômetros, e as fazendas da Iron Legion apagam as lanternas para não chamar atenção." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "Os charr não constroem para durar bonito. Constroem para durar. Cada torre, cada ponte, cada muro destas marcas foi pensado para o próximo ataque. É um povo que nunca teve o luxo da paz, e ainda não aprendeu a confiar nela." }
+      ]
+    }
+  ]
+}

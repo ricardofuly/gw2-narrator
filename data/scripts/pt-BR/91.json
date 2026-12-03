@@ -1,0 +1,57 @@
+{
+  "mapId": 91,
+  "name": "The Grove",
+  "region": "Tarnished Coast",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 15 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "The Grove. Você está entre as raízes e os galhos da Pale Tree, a mãe de todos os sylvari. Galhos viram pontes, folhas viram tetos, flores viram lanternas. Esta cidade não foi construída. Ela cresceu." },
+        { "role": "narrador", "text": "Séculos atrás, havia uma vila humana aqui. Ronan, um soldado da Shining Blade, encontrou numa caverna sementes do tamanho de um punho e levou uma para casa. Quando chegou, a vila tinha sido massacrada pelos mursaat. A filha dele estava entre os mortos." },
+        { "role": "narrador", "text": "No luto, Ronan jurou nunca mais lutar e plantou a semente sobre o túmulo da família. Junto com Ventari, um centauro que também tinha abandonado a guerra, cuidou da árvore até o fim da vida. Da dor de um e da paz do outro nasceu um povo inteiro." }
+      ]
+    },
+    {
+      "id": "helix",
+      "trigger": { "type": "sector", "sectorId": 911 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Great Helix. Uma espiral de galhos sobe pelo coração da árvore. Os sylvari dizem que, quanto mais alto se sobe, mais perto se chega dos sonhos da Mãe." },
+        { "role": "sylvari", "text": "Antes de despertar, todos nós sonhamos o Sonho. Vi oceanos que nunca toquei, ouvi vozes que nunca conheci. Às vezes sinto falta de lá. Mas aqui fora, pelo menos, as coisas ainda conseguem me surpreender." }
+      ]
+    },
+    {
+      "id": "song-bower",
+      "trigger": { "type": "sector", "sectorId": 916 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "The Song Bower. Sylvari se reúnem para cantar e contar o que descobriram do mundo. Os primeiros a despertar, os Firstborn, carregaram responsabilidades enormes. Um deles, Trahearne, viria a liderar o Pacto contra um dragão ancião." }
+      ]
+    },
+    {
+      "id": "seawatcher",
+      "trigger": { "type": "sector", "sectorId": 903 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Seawatcher's Ledge. Daqui se vê o mar entre as folhas. Os sylvari vêm olhar a água ao entardecer, como se o horizonte fosse uma pergunta que ainda não sabem formular." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Ventari gravou sua filosofia numa tábua de pedra antes de morrer, e a Pale Tree usa essas palavras para ensinar a moral aos filhos. Um centauro que um dia fez a guerra deixou de herança as leis de um povo que ele nem chegou a conhecer." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "Ouça o farfalhar das folhas. Dizem que é a Pale Tree falando com seus filhos, mesmo com os que estão longe. Para um sylvari, ninguém está sozinho de verdade: sempre há uma raiz ligando cada um de volta para casa." }
+      ]
+    }
+  ]
+}

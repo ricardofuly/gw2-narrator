@@ -1,0 +1,73 @@
+{
+  "mapId": 32,
+  "name": "Diessa Plateau",
+  "region": "Ascalon",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Diessa Plateau. Um planalto de vento forte ao norte da Black Citadel, com pastos de gado, moinhos de madeira e pedras antigas. É uma das duas grandes terras da Iron Legion em Ascalon, e a que mais sente o peso do passado." },
+        { "role": "narrador", "text": "Por séculos, a Flame Legion governou os charr pelo medo, com xamãs e falsos deuses. As outras legiões a derrubaram, mas ela não desapareceu: se escondeu nestas terras e ainda tenta envenenar lagos, queimar pontes e reconquistar o povo que a expulsou." }
+      ]
+    },
+    {
+      "id": "breached-wall",
+      "trigger": { "type": "sector", "sectorId": 39 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "The Breached Wall. Restos da grande muralha que os humanos ergueram para conter os charr. Eles acreditavam que ela era invencível. As pedras ainda têm marcas de fogo, e o rombo por onde o exército passou nunca foi fechado." }
+      ]
+    },
+    {
+      "id": "incendio",
+      "trigger": { "type": "sector", "sectorId": 26 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Incendio Templum. Um templo da Flame Legion, onde fogueiras queimam dia e noite em honra a deuses que nunca existiram. O ar arde nos olhos." },
+        { "role": "charr", "text": "Meu avô se curvou para esses xamãs. Meu pai ajudou a derrubar eles. Eu vou terminar o serviço. Nenhum charr vai se ajoelhar de novo diante de fogo e mentira." }
+      ]
+    },
+    {
+      "id": "blackblade",
+      "trigger": { "type": "sector", "sectorId": 29 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Blackblade Lake. As máquinas de tratamento de água zumbem na margem. Os ritualistas da Flame Legion já tentaram poluir este lago para matar de sede as fazendas da Iron Legion, e elementais de piche saem do fundo para quebrar os filtros." }
+      ]
+    },
+    {
+      "id": "butchers-block",
+      "trigger": { "type": "sector", "sectorId": 31 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Butcher's Block. Currais, cheiro de esterco e berros de gado. Os charr de Diessa tocam boiadas inteiras até aqui, e até organizam corridas de vaca quando os campos estão livres de vermes gigantes." },
+        { "role": "charr", "text": "Guerra é importante. Mas legião nenhuma marcha de barriga vazia. Quem cuida do gado aqui ganha respeito de centurião." }
+      ]
+    },
+    {
+      "id": "nolan",
+      "trigger": { "type": "sector", "sectorId": 28 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Town of Nolan. Um nome humano que sobreviveu à conquista. As casas mudaram de dono, as ruas mudaram de idioma, mas o nome ficou, como uma lápide que ninguém teve coragem de arrancar." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Na guerra de Flame and Frost, a Flame Legion se aliou aos dredge na chamada Molten Alliance e abriu portais neste planalto. As cicatrizes ainda estão aí: crateras, carcaças de transportes blindados, cercas refeitas às pressas." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "O vento de Diessa nunca para. Ele assobia entre as pedras, levanta poeira, apaga pegadas, como se a terra quisesse esquecer o que aconteceu aqui. Nem o vento dá conta de tanto." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "mapId": 218,
+  "name": "Black Citadel",
+  "region": "Ascalon",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 15 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Black Citadel. Aço, fumaça e engrenagens. A capital dos charr não foi feita para ser bonita, foi feita para vencer. É o quartel-general da Iron Legion, a fábrica de tanques, veículos e armas de todas as Altas Legiões." },
+        { "role": "narrador", "text": "Ela foi erguida sobre as ruínas de Rin, uma grande cidade humana de Ascalon. Os charr não apagaram o passado: construíram por cima dele, viga sobre pedra. E a cidade funciona como um relógio, com leis pragmáticas e a Adamant Guard vigiando cada esquina." }
+      ]
+    },
+    {
+      "id": "rin",
+      "trigger": { "type": "sector", "sectorId": 822 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Ruins of Rin. Arcos de pedra e restos de muralhas aparecem entre as estruturas de ferro, como ossos de um animal que a cidade engoliu." },
+        { "role": "charr", "text": "Os filhotes perguntam por que a gente não derruba essas pedras de vez. Eu digo: porque é bom lembrar que tudo cai. Até nós, se ficarmos fracos." }
+      ]
+    },
+    {
+      "id": "nolani",
+      "trigger": { "type": "sector", "sectorId": 811 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Haunted Nolani. Aqui ficava a Nolani Academy, onde jovens de Ascalon aprendiam a lutar antes do Searing. Muitos morreram defendendo esta terra, e alguns, dizem, nunca saíram das salas de aula." },
+        { "role": "narrador", "text": "Os charr evitam este canto à noite. Não por medo, garantem. Por respeito. Até um conquistador sabe quando está pisando em túmulos." }
+      ]
+    },
+    {
+      "id": "bane",
+      "trigger": { "type": "sector", "sectorId": 740 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "The Bane. A arena da cidade, bem no centro, à sombra do Imperator's Core. Aqui os charr resolvem disputas, testam recrutas e assistem lutas aos gritos. Para um povo que nasceu na guerra, a arena é o mais perto que existe de um teatro." }
+      ]
+    },
+    {
+      "id": "core",
+      "trigger": { "type": "sector", "sectorId": 747 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Imperator's Core. Os escritórios de comando da cidade, onde se decide guerra, paz e o futuro de toda uma raça. Por muito tempo, a única palavra conhecida nestas salas era guerra. Hoje se discutem tratados com os humanos, e mudar é a coisa mais difícil para um povo que sempre sobreviveu sendo forte." }
+      ]
+    },
+    {
+      "id": "smelter",
+      "trigger": { "type": "sector", "sectorId": 832 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Great Imperial Smelter. O calor chega antes do barulho. Metal derretido escorre em canais, e as chapas que saem daqui vão virar blindagem de tanques que nunca vão ver esta cidade de novo." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "charr", "text": "Na Iron Legion a gente aprende cedo: se funciona, não é feio. Se não funciona, conserta. Se não dá para consertar, desmonta e faz outra coisa. Serve para máquina e serve para plano de batalha." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "Escute os martelos, os apitos das fábricas, as ordens gritadas nos pátios. A Black Citadel nunca descansa. Para os charr, descanso é luxo de quem não tem inimigos, e eles nunca deixaram de ter." }
+      ]
+    }
+  ]
+}

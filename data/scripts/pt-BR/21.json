@@ -1,0 +1,65 @@
+{
+  "mapId": 21,
+  "name": "Fields of Ruin",
+  "region": "Ascalon",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Fields of Ruin. Uma planície grande no sudeste de Ascalon, encostada na muralha leste do mundo. Durante séculos, foi o palco da guerra entre humanos e charr. Cada pedra tem sangue, cada vale tem um túmulo sem nome." },
+        { "role": "narrador", "text": "Agora, no centro destes campos, delegações dos dois povos negociam a paz. E os inimigos dela também estão aqui: humanos Separatists e charr Renegades, que concordam numa única coisa, a de que os seus governos estão errados e a matança deve continuar." }
+      ]
+    },
+    {
+      "id": "ebonhawke",
+      "trigger": { "type": "sector", "sectorId": 367 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Ebonhawke. Uma fortaleza encaixada entre as montanhas de Blazeridge e o deserto de cristal. Antes do Foefire, o rei Adelbern mandou para cá a Ebon Vanguard, e foi isso que salvou a cidade. Por mais de dois séculos, ela resistiu sozinha, cercada, como o último pedaço de pé do reino de Ascalon." },
+        { "role": "humano", "text": "A gente cresce ouvindo que os charr são monstros. Agora mandam a gente apertar a pata deles. Eu entendo o motivo. Só não sei se o meu coração entende." }
+      ]
+    },
+    {
+      "id": "siege",
+      "trigger": { "type": "sector", "sectorId": 373 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "The Siege Plains. Aqui os exércitos charr acampavam por anos tentando quebrar Ebonhawke. O chão ainda devolve pontas de flecha, pedaços de armadura e ossos que ninguém enterrou." },
+        { "role": "narrador", "text": "Alguns veteranos dos dois lados vêm até aqui em silêncio, nunca no mesmo dia. Não para comemorar. Para lembrar quem não voltou." }
+      ]
+    },
+    {
+      "id": "last-stand",
+      "trigger": { "type": "sector", "sectorId": 365 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Last Stand Shelter. Um abrigo com nome de despedida. Ao leste, os ogros descem das montanhas em bandos, e este é um dos dois grandes caminhos por onde eles invadem Ascalon. Humanos e charr defendem estas trincheiras lado a lado, porque o ogro não pergunta a raça de ninguém." }
+      ]
+    },
+    {
+      "id": "blackwing",
+      "trigger": { "type": "sector", "sectorId": 366 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Blackwing Excavation. Mineiros escavam a encosta sob a proteção dos Sentinels, enquanto devoradores Branded descem do norte com cascos de cristal roxo. Cada carregamento de minério que sai daqui foi pago com uma noite de vigília." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Mensageiros reais cruzam estes campos levando cartas entre Divinity's Reach e a Black Citadel. Uma palavra errada num tratado pode reacender duzentos anos de guerra, e cada mensageiro sabe disso quando aperta a bolsa contra o peito." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "A paz é mais difícil que a guerra. Na guerra, você sabe quem é o inimigo. Na paz, você precisa olhar para ele e enxergar alguém que também enterrou filhos, irmãos, amigos. Fields of Ruin está aprendendo isso devagar, e com dor." }
+      ]
+    }
+  ]
+}

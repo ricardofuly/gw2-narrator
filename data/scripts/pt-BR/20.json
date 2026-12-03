@@ -1,0 +1,67 @@
+{
+  "mapId": 20,
+  "name": "Blazeridge Steppes",
+  "region": "Ascalon",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Blazeridge Steppes. Estepes secas na fronteira leste de Ascalon, montanhas cortantes no horizonte e, atravessando metade da paisagem como uma ferida aberta, o Dragonbrand." },
+        { "role": "narrador", "text": "No ano 1320, Kralkatorrik, o dragão ancião do cristal, despertou e alçou voo. Por onde passou, a terra virou cristal, os animais viraram monstros e as pessoas viraram Branded: servos vazios, de olhos roxos, sem lembrança de quem foram." },
+        { "role": "narrador", "text": "Do outro lado, os ogros forçam a fronteira. Os charr seguram as duas frentes ao mesmo tempo, e não reclamam disso em voz alta." }
+      ]
+    },
+    {
+      "id": "steeleye",
+      "trigger": { "type": "sector", "sectorId": 485 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Steeleye Span. Muralhas ao norte e ao sul, e soldados que já perderam a conta de quantas vezes defenderam as duas. Quando o Branded ataca de um lado, os ogros costumam aproveitar o outro." },
+        { "role": "charr", "text": "Dormir? Dormi em 1324, acho. Foi bom. Pretendo repetir quando o dragão morrer." }
+      ]
+    },
+    {
+      "id": "terra-combusta",
+      "trigger": { "type": "sector", "sectorId": 503 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Terra Combusta. O chão aqui parece vivo de um jeito errado. Cristais brotam da terra, o ar vibra com uma energia estranha, e tudo o que fica tempo demais começa a mudar. Minions do dragão sugam a magia das linhas de força que correm debaixo do solo." },
+        { "role": "narrador", "text": "O Branded não sente dor, nem medo, nem saudade. O mais assustador é isso: perder-se tão completamente que não sobra ninguém para sofrer." }
+      ]
+    },
+    {
+      "id": "degun-shun",
+      "trigger": { "type": "sector", "sectorId": 497 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Degun Shun. Um acampamento de ogros diferente dos outros: aqui vivem os mais fracos do bando, os que ninguém leva para a guerra. Eles domam bichos de estimação com uma paciência comovente, e quem os ajuda ganha um aliado improvável." }
+      ]
+    },
+    {
+      "id": "tumok",
+      "trigger": { "type": "sector", "sectorId": 491 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Tumok's Last Stand. Os charr dão nome aos lugares onde alguém lutou até o fim." },
+        { "role": "charr", "text": "Não sei quem foi Tumok. Sei que ele não recuou. Para um charr, não existe epitáfio melhor." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "No meio das estepes existe um templo chamado Serenity Temple. Os estudiosos que vão até lá encontram um espírito furioso, o de Kendrick Redstaff, que se recusa a deixar as ruínas em paz. Serenidade, aqui, é só nome." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "O vento das estepes carrega pó de cristal. Ele brilha no sol, quase bonito. Os charr mais velhos cobrem o focinho quando ele sopra. Eles sabem que nem tudo que brilha é inofensivo." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "mapId": 31,
+  "name": "Snowden Drifts",
+  "region": "Shiverpeak Mountains",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Snowden Drifts. Montes de neve que o vento muda de lugar todo dia, cavernas de gelo azul, e vilas de refugiados espalhadas pelos vales. Kodan e quaggans fugiram das Far Shiverpeaks quando Jormag avançou, e recomeçaram a vida aqui." },
+        { "role": "narrador", "text": "Muito antes deles, estas montanhas foram dos anões. Eles cavaram salões imensos, forjaram armas lendárias e, para enfrentar o Great Destroyer, se entregaram a um ritual que os transformou em pedra viva e os levou para as profundezas, de onde nunca voltaram." }
+      ]
+    },
+    {
+      "id": "jalis",
+      "trigger": { "type": "sector", "sectorId": 1015 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "King Jalis's Refuge. Um nome que ecoa das lendas. Jalis Ironhammer foi rei dos anões nos seus últimos dias de glória e liderou o povo no sacrifício que o apagou da superfície de Tyria." },
+        { "role": "norn", "text": "Dizem que os anões ainda estão lá embaixo, lutando no escuro. Quando a montanha treme, eu gosto de pensar que é um martelo anão batendo em alguma coisa que mereceu." }
+      ]
+    },
+    {
+      "id": "owl",
+      "trigger": { "type": "sector", "sectorId": 239 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Owl's Abattoir. Corujas brancas pousam nos galhos e observam sem piscar. Caçadores dos Sons of Svanir vêm até aqui matá-las e erguer totens do dragão, e uma xamã da Coruja passa as noites purificando as aves e derrubando os totens." },
+        { "role": "narrador", "text": "Os norn ainda honram a Coruja entre os Espíritos da Natureza. Os servos de Jormag sabem disso, e é exatamente por isso que caçam aqui." }
+      ]
+    },
+    {
+      "id": "jotun",
+      "trigger": { "type": "sector", "sectorId": 234 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Jotun's Vista. Os jotun hoje vivem como brutos, brigando entre si e guardando relíquias que não entendem. Mas há muito tempo eles tinham escrita, magia e reinos inteiros. O orgulho os derrubou, e cada ruína jotun é um aviso de pedra." }
+      ]
+    },
+    {
+      "id": "molengrad",
+      "trigger": { "type": "sector", "sectorId": 221 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Molengrad. Túneis dredge, trilhos e o eco abafado de máquinas debaixo da neve. Um comissário patrulha os morros, e as vilas de refugiados ouvem o chão tremer à noite, sem saber se é o vento ou a próxima escavação." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Em Valslake e nas vilas próximas, quaggans refugiados chegam escoltados, tremendo, contando sobre icebrood que perseguem as caravanas. Os norn das herdades vizinhas dividem lenha e peixe com eles. Ninguém pede nada em troca. No frio, a generosidade é questão de sobrevivência." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "A neve de Snowden cobre tudo: ruínas, pegadas, memórias. Mas a pedra lembra. Encoste a mão em qualquer muro antigo daqui e sinta: estas montanhas já foram lar de heróis que o mundo esqueceu." }
+      ]
+    }
+  ]
+}

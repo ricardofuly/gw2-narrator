@@ -1,0 +1,65 @@
+{
+  "mapId": 17,
+  "name": "Harathi Hinterlands",
+  "region": "Kryta",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Harathi Hinterlands. O extremo norte de Kryta, onde a guerra não é rumor de taverna: é rotina. Trincheiras, catapultas queimadas, estandartes rasgados presos em estacas." },
+        { "role": "narrador", "text": "Foi por estas colinas que os charr invadiram Kryta no ano 1071. Hoje quem desce delas são os centauros Harathi, com os Modniir ao lado. A Seraph segura a linha com suprimentos que chegam de barco pelo lago Doric, e cada colina daqui já trocou de dono mais vezes do que alguém consegue contar." }
+      ]
+    },
+    {
+      "id": "modniir",
+      "trigger": { "type": "sector", "sectorId": 345 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Modniir Gorge. Tambores ecoam nas paredes do desfiladeiro como um coração de guerra. É daqui que os Modniir, o clã mais brutal dos centauros, lançam seus ataques contra os acampamentos da Seraph em Bridgewatch." },
+        { "role": "humano", "text": "Eles cantam antes de atacar. Uma música grave, bonita até. Na primeira vez eu parei para ouvir. Meu sargento me derrubou no chão um segundo antes da lança passar." }
+      ]
+    },
+    {
+      "id": "thunder-rock",
+      "trigger": { "type": "sector", "sectorId": 347 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Thunder Rock. Uma rocha alta que domina o vale, coberta de marcas de flechas. Quem a controla enxerga as tropas inimigas a quilômetros, e por isso o assalto a Thunder Rock é sempre a batalha mais sangrenta de Harathi." }
+      ]
+    },
+    {
+      "id": "demetra",
+      "trigger": { "type": "sector", "sectorId": 356 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "As ruínas de Holy Demetra. Colunas quebradas e altares cobertos de musgo, restos das antigas vilas krytanas que existiam aqui antes da guerra. Um fantasma corrompido ronda as pedras e não deixa ninguém rezar em paz." },
+        { "role": "humano", "text": "Venho aqui depois da patrulha. Não sei se os deuses ainda escutam. Mas o silêncio daqui me lembra que um dia isso foi um lugar de gente, não de trincheira." }
+      ]
+    },
+    {
+      "id": "nightguard",
+      "trigger": { "type": "sector", "sectorId": 341 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Nightguard Beach. Areia clara, ondas mansas, e sentinelas que vigiam o mar a noite inteira, porque em Harathi o ataque também pode vir pela água. É a praia mais bonita do norte de Kryta, e ninguém tira as botas para entrar nela." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "Uma ironia que poucos soldados da Seraph conhecem: Ventari, o centauro sábio que ajudou a plantar a Pale Tree e escreveu as leis de bondade dos sylvari, era um ancião Harathi. Na juventude, lutou contra humanos. Na velhice, passou a detestar a violência que via nos dois povos." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "Repare nas cercas improvisadas, nas cruzes de madeira à beira da estrada, nas panelas penduradas que servem de alarme. Harathi aprendeu a viver em guerra. E perto de cada acampamento, alguém sempre planta um canteiro de flores." }
+      ]
+    }
+  ]
+}

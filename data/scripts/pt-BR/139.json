@@ -1,0 +1,64 @@
+{
+  "mapId": 139,
+  "name": "Rata Sum",
+  "region": "Tarnished Coast",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 15 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Rata Sum. Um cubo gigante flutuando sobre o vale, cheio de laboratórios, portais e asura discutindo em voz alta quem é mais genial. É a capital da ciência em Tyria." },
+        { "role": "narrador", "text": "Há uns duzentos e cinquenta anos, o Great Destroyer expulsou os asura das profundezas. Eles chegaram às ruínas fortificadas de uma civilização anterior, instalaram geradores geomísticos e montaram aqui um posto de emergência. O improviso virou uma obra-prima geométrica." }
+      ]
+    },
+    {
+      "id": "snaff",
+      "trigger": { "type": "sector", "sectorId": 920 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Snaff Memorial Lab. Snaff foi um dos maiores golemantes asura, autor de um manual de teoria golemântica comparada e mestre de Zojja e Kudu. Ele entrou para a Destiny's Edge e enfrentou o dragão Kralkatorrik no deserto de cristal." },
+        { "role": "narrador", "text": "Não voltou. Sua morte partiu a companhia e o coração de Zojja. Os asura criaram o Prêmio Snaff e este laboratório em sua honra, e um povo tão barulhento entra aqui em silêncio." }
+      ]
+    },
+    {
+      "id": "synergetics",
+      "trigger": { "type": "sector", "sectorId": 937 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "College of Synergetics. Rata Sum tem três grandes faculdades: Statics, que valoriza a cooperação e o que é feito para durar; Dynamics, que valoriza energia e ousadia; e Synergetics, que estuda os padrões ocultos do universo. Cada asura jura que a sua está certa. Todos têm um pouco de razão. Nenhum admite." }
+      ]
+    },
+    {
+      "id": "polymock",
+      "trigger": { "type": "sector", "sectorId": 1016 },
+      "once": true,
+      "lines": [
+        { "role": "asura", "text": "Polymock é um jogo de estratégia altamente sofisticado. Não, não é brincar de bonequinho. Quem diz isso perdeu feio na última rodada e está com inveja." }
+      ]
+    },
+    {
+      "id": "port",
+      "trigger": { "type": "sector", "sectorId": 1022 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Rata Sum Port Authority. Portais asura ligam esta cidade a quase todo canto de Tyria. Para os asura, distância é só um problema de engenharia, e eles o resolveram antes do almoço." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "asura", "text": "O Conselho Arcano governa a cidade. Na teoria, pelo mérito. Na prática, pelo mérito de quem fala mais rápido. Eu mesmo ganharia uma cadeira, se me deixassem terminar uma frase." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "Olhe as luzes dos portais piscando, os golems carregando caixas, os aprendizes correndo atrasados. Os asura são pequenos, arrogantes e impossíveis. Se um dia os dragões forem vencidos de vez, boa parte da resposta terá saído daqui." }
+      ]
+    }
+  ]
+}

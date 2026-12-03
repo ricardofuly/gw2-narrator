@@ -1,0 +1,38 @@
+{
+  "mapId": 53,
+  "name": "Sparkfly Fen",
+  "region": "Tarnished Coast",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Sparkfly Fen. Um pântano iluminado por milhares de vaga-lumes, como se as estrelas tivessem descido para dormir entre os juncos. Entre a água e a lama aparecem ruínas da antiga Kryta e da antiga Orr." },
+        { "role": "narrador", "text": "Este é o principal campo de batalha contra as forças de Zhaitan no continente. Da costa estilhaçada ao sul, emerge de tempos em tempos Tequatl, o Sem Sol, o campeão morto-vivo do dragão. Quando ele surge, os vaga-lumes se apagam, e o pântano inteiro prende a respiração." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "No idioma dos hylek, Tequatl quer dizer aquele na escuridão. Eles chamam os Risen de os Sem Sol, e por isso o nome soa como uma sentença: o morto que vive na escuridão. Ele foi impregnado com muito mais energia de Zhaitan do que qualquer outro servo." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 420 },
+      "lines": [
+        { "role": "narrador", "text": "Os hylek raramente se aliam entre si. Mas várias tribos que perderam as terras para os Risen se reuniram nos Zintl Holy Grounds, buscando orientação do deus Zintl. Povos rivais rezando lado a lado: é isso que um dragão consegue fazer." }
+      ]
+    },
+    {
+      "id": "idle-3",
+      "trigger": { "type": "idle", "minSec": 660 },
+      "lines": [
+        { "role": "narrador", "text": "Quando Tequatl ataca, aventureiros de toda Tyria correm para a costa. Ninguém os obriga. Eles vão porque sabem que, sozinho, ninguém derruba um dragão. Juntos, quem sabe. Esse quem sabe é o que move este mundo." }
+      ]
+    }
+  ]
+}

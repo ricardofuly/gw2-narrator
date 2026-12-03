@@ -1,0 +1,65 @@
+{
+  "mapId": 62,
+  "name": "Cursed Shore",
+  "region": "Ruins of Orr",
+  "version": 2,
+  "segments": [
+    {
+      "id": "intro",
+      "trigger": { "type": "map_enter", "delaySec": 20 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Cursed Shore. O fim da estrada. A costa oeste de Orr, com os templos de Grenth e Melandru e, adiante, a entrada da Cidade Arruinada de Arah, onde os deuses humanos um dia caminharam entre mortais. Foi lá que Zhaitan fez seu ninho." },
+        { "role": "narrador", "text": "Cada metro desta praia foi conquistado pelo Pacto com sangue. Os soldados avançaram contra ondas sem fim de Risen sabendo que muitos não voltariam. E avançaram, porque se Orr não caísse, o resto do mundo cairia." }
+      ]
+    },
+    {
+      "id": "penitent",
+      "trigger": { "type": "sector", "sectorId": 707 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Penitent Path. Antigamente, fiéis percorriam este caminho de joelhos, pedindo perdão. Hoje o Pacto mantém aqui o Penitent Camp, e os soldados o percorrem de armas em punho, pedindo só para chegar vivos ao fim do dia." },
+        { "role": "charr", "text": "Eu não rezo. Mas quando passo por aqui, ando mais devagar. Tem muito charr, humano, norn e asura enterrado debaixo desta lama." }
+      ]
+    },
+    {
+      "id": "promenade",
+      "trigger": { "type": "sector", "sectorId": 720 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Promenade of the Gods. Estátuas dos deuses enfileiradas, muitas quebradas, outras cobertas de cracas. Os humanos que passam por aqui costumam parar diante delas em silêncio." },
+        { "role": "humano", "text": "Eles foram embora, os deuses. Deixaram a gente com dragões, mortos e mar. E eu ainda converso com eles. Acho que é mais por mim do que por eles." }
+      ]
+    },
+    {
+      "id": "verdance",
+      "trigger": { "type": "sector", "sectorId": 711 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Cathedral of Verdance. O verde de Melandru, deusa da natureza, ainda aparece nas paredes, em relevos de folhas e raízes. Entre eles crescem agora corais mortos e espinhos de corrupção, como uma caricatura cruel do que a deusa abençoava." }
+      ]
+    },
+    {
+      "id": "tombs",
+      "trigger": { "type": "sector", "sectorId": 719 },
+      "once": true,
+      "lines": [
+        { "role": "narrador", "text": "Azabe Qabar, as tumbas reais. Exploradores do Priorado descem até o Reliquary Vault atrás de artefatos orrianos, sabendo que os antigos reis não descansam em paz desde que Orr voltou à superfície." }
+      ]
+    },
+    {
+      "id": "idle",
+      "trigger": { "type": "idle", "minSec": 180 },
+      "lines": [
+        { "role": "narrador", "text": "No ano 1325, o Pacto atravessou estas praias, subiu até Arah e derrubou Zhaitan. A vitória custou um preço que os soldados ainda carregam. E olhe para esta costa: ainda há mortos andando, corrupção na água, trabalho a fazer." }
+      ]
+    },
+    {
+      "id": "idle-2",
+      "trigger": { "type": "idle", "minSec": 480 },
+      "lines": [
+        { "role": "narrador", "text": "Algumas vitórias não terminam com fanfarra. Terminam com gente cansada voltando ao posto toda manhã, limpando a lama das botas, e seguindo em frente um dia de cada vez." }
+      ]
+    }
+  ]
+}
